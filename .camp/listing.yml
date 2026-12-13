@@ -7,12 +7,32 @@
 #   description: |
 #     What the plugin does, and who it is for.
 name: Custom home pages
-summary: Custom home pages for standard Moodle™ LMS installations — fully open source under GPL 3.0, with no restrictions on commercial use. Part of the MuTMS suite.
+summary: Multiple custom home pages with blocks, shown to guests, all users or selected cohorts. Part of the MuTMS suite.
+description: |
+  Replaces or supplements the standard Moodle™ LMS home page with any number of custom
+  home pages built from blocks, each shown only to the users it is meant for.
+
+  - Pages visible to guests, all users or members of selected cohorts, ordered by priority
+  - Draft, active and archived statuses, optional hidden before and hidden after dates
+  - "Home" menu leads to the first available custom page, other pages in an extra menu
+  - Management of pages delegated to course categories
+  - Multi-tenancy aware, pages may be hidden from tenant users
+
+  Part of the [MuTMS suite](https://github.com/mutms) of open source plugins for Moodle™ LMS,
+  commercial support is available.
+screenshots:
+  - path: .camp/screenshots/pages.png
+    caption: Custom home pages with their visibility and status
+  - path: .camp/screenshots/page.png
+    caption: Page settings with cohort visibility and scheduling
+  - path: .camp/screenshots/home.png
+    caption: Custom home page with blocks and an extra menu of other pages
 # Disclosure labels — all that apply:
 #   fully-free | freemium | paid-service | external-account
 #   donation-supported | commercial-support-available
 labels:
   - fully-free
+  - commercial-support-available
 links:
   docs: https://github.com/mutms/moodle-tool_muhome#readme
   issues: https://github.com/mutms/moodle-tool_muhome/issues
